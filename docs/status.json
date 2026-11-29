@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-11-29T07:21:59.909675+00:00",
+  "generated_utc": "2026-11-29T20:28:53.665211+00:00",
   "source": "https://github.com/ferteque/Curated-M3U-Repository/raw/refs/heads/main/epg6.xml.gz",
-  "channel_count": 15913,
-  "programme_count": 1118944,
+  "channel_count": 15814,
+  "programme_count": 1134650,
   "future_sports_candidates": 100000,
   "note": "Sport and live labels are heuristic; verify title and broadcast before adding calendar events."
 }
